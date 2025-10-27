@@ -32,10 +32,11 @@ Permitir que um Professor crie seu primeiro Projeto e que uma Equipe de alunos i
 - Configuração do backend NestJS (estrutura, autenticação, entidades)
 - Configuração do frontend Flutter (estrutura, autenticação, provedores)
 - Criação do arquivo README do projeto
+- Inicialização do repositório Git com commit inicial
+- Configuração do CI/CD para backend e frontend
+- Configuração do Firebase e banco de dados
 
 ### Próximas Atividades
-- Configuração do repositório GitHub
-- Configuração do banco de dados PostgreSQL
 - Configuração da autenticação Firebase
 - Início do desenvolvimento da US-101 (Autenticação) com TDD
 - Criação dos testes unitários para autenticação
