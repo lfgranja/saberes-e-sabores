@@ -35,6 +35,8 @@ Permitir que um Professor crie seu primeiro Projeto e que uma Equipe de alunos i
 - Inicialização do repositório Git com commit inicial
 - Configuração do CI/CD para backend e frontend
 - Configuração do Firebase e banco de dados
+- Criação do branch lfgranja/sprint1-us101
+- Criação de todos os épicos (E01-E07) e User Stories da Sprint 1 (US-101-US-106) como issues no repositório GitHub
 
 ### Próximas Atividades
 - Configuração da autenticação Firebase
