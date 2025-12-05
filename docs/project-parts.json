@@ -1,0 +1,25 @@
+{
+  "repository_type": "multi-part",
+  "parts": [
+    {
+      "part_id": "backend",
+      "root_path": "/home/lfgranja/development/saberesesabores/backend",
+      "project_type_id": "backend",
+      "display_name": "Backend"
+    },
+    {
+      "part_id": "frontend",
+      "root_path": "/home/lfgranja/development/saberesesabores/frontend",
+      "project_type_id": "mobile",
+      "display_name": "Mobile"
+    }
+  ],
+  "integration_points": [
+    {
+      "from": "frontend",
+      "to": "backend",
+      "type": "REST API",
+      "details": "Authentication via auth_provider.dart to auth.controller.ts"
+    }
+  ]
+}
