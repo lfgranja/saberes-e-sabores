@@ -1,0 +1,470 @@
+{
+  "workflow_version": "1.2.0",
+  "timestamps": {
+    "started": "2025-11-11T03:17:39Z",
+    "last_updated": "2025-11-11T03:45:53Z",
+    "completed": "2025-11-11T03:45:53Z"
+  },
+  "mode": "initial_scan",
+  "scan_level": "quick",
+  "project_root": "/home/lfgranja/development/saberesesabores",
+  "output_folder": "/home/lfgranja/development/saberesesabores/docs",
+  "completed_steps": [
+    {
+      "step": "step_1",
+      "status": "completed",
+      "timestamp": "2025-11-11T03:19:45Z",
+      "summary": "Classified as multi-part with 2 parts"
+    },
+    {
+      "step": "step_2",
+      "status": "completed",
+      "timestamp": "2025-11-11T03:20:54Z",
+      "summary": "Found 24 existing documentation files"
+    },
+    {
+      "step": "step_3",
+      "status": "completed",
+      "timestamp": "2025-11-11T03:26:56Z",
+      "summary": "Tech stack analyzed for 2 parts"
+    },
+    {
+      "step": "step_4",
+      "status": "completed",
+      "timestamp": "2025-11-11T03:32:03Z",
+      "summary": "Conditional analysis complete for 2 parts"
+    },
+    {
+      "step": "step_5",
+      "status": "completed",
+      "timestamp": "2025-11-11T03:33:36Z",
+      "summary": "Source tree documented"
+    },
+    {
+      "step": "step_6",
+      "status": "completed",
+      "timestamp": "2025-11-11T03:35:36Z",
+      "summary": "Dev/deployment guides written"
+    },
+    {
+      "step": "step_7",
+      "status": "completed",
+      "timestamp": "2025-11-11T03:36:31Z",
+      "summary": "Integration architecture documented"
+    },
+    {
+      "step": "step_8",
+      "status": "completed",
+      "timestamp": "2025-11-11T03:37:56Z",
+      "summary": "Architecture docs written for 2 parts"
+    },
+    {
+      "step": "step_9",
+      "status": "completed",
+      "timestamp": "2025-11-11T03:43:13Z",
+      "summary": "All supporting docs written"
+    },
+    {
+      "step": "step_10",
+      "status": "completed",
+      "timestamp": "2025-11-11T03:44:14Z",
+      "summary": "Master index generated"
+    },
+    {
+      "step": "step_11",
+      "status": "completed",
+      "timestamp": "2025-11-11T03:45:03Z",
+      "summary": "Validation and review complete"
+    },
+    {
+      "step": "step_12",
+      "status": "completed",
+      "timestamp": "2025-11-11T03:45:53Z",
+      "summary": "Workflow complete"
+    }
+  ],
+  "current_step": "completed",
+  "findings": {
+    "project_types": [
+      {
+        "part_id": "backend",
+        "project_type_id": "backend",
+        "display_name": "Backend"
+      },
+      {
+        "part_id": "frontend",
+        "project_type_id": "mobile",
+        "display_name": "Mobile"
+      }
+    ],
+    "existing_documentation": [
+      {
+        "file_path": "/home/lfgranja/development/saberesesabores/.bmad/bmm/docs/README.md",
+        "relative_path": ".bmad/bmm/docs/README.md",
+        "file_type": "readme",
+        "part": "root"
+      },
+      {
+        "file_path": "/home/lfgranja/development/saberesesabores/.bmad/bmm/docs/agents-guide.md",
+        "relative_path": ".bmad/bmm/docs/agents-guide.md",
+        "file_type": "documentation",
+        "part": "root"
+      },
+      {
+        "file_path": "/home/lfgranja/development/saberesesabores/.bmad/bmm/docs/brownfield-guide.md",
+        "relative_path": ".bmad/bmm/docs/brownfield-guide.md",
+        "file_type": "documentation",
+        "part": "root"
+      },
+      {
+        "file_path": "/home/lfgranja/development/saberesesabores/.bmad/bmm/docs/enterprise-agentic-development.md",
+        "relative_path": ".bmad/bmm/docs/enterprise-agentic-development.md",
+        "file_type": "documentation",
+        "part": "root"
+      },
+      {
+        "file_path": "/home/lfgranja/development/saberesesabores/.bmad/bmm/docs/faq.md",
+        "relative_path": ".bmad/bmm/docs/faq.md",
+        "file_type": "documentation",
+        "part": "root"
+      },
+      {
+        "file_path": "/home/lfgranja/development/saberesesabores/.bmad/bmm/docs/glossary.md",
+        "relative_path": ".bmad/bmm/docs/glossary.md",
+        "file_type": "documentation",
+        "part": "root"
+      },
+      {
+        "file_path": "/home/lfgranja/development/saberesesabores/.bmad/bmm/docs/party-mode.md",
+        "relative_path": ".bmad/bmm/docs/party-mode.md",
+        "file_type": "documentation",
+        "part": "root"
+      },
+      {
+        "file_path": "/home/lfgranja/development/saberesesabores/.bmad/bmm/docs/quick-spec-flow.md",
+        "relative_path": ".bmad/bmm/docs/quick-spec-flow.md",
+        "file_type": "documentation",
+        "part": "root"
+      },
+      {
+        "file_path": "/home/lfgranja/development/saberesesabores/.bmad/bmm/docs/quick-start.md",
+        "relative_path": ".bmad/bmm/docs/quick-start.md",
+        "file_type": "documentation",
+        "part": "root"
+      },
+      {
+        "file_path": "/home/lfgranja/development/saberesesabores/.bmad/bmm/docs/scale-adaptive-system.md",
+        "relative_path": ".bmad/bmm/docs/scale-adaptive-system.md",
+        "file_type": "documentation",
+        "part": "root"
+      },
+      {
+        "file_path": "/home/lfgranja/development/saberesesabores/.bmad/bmm/docs/test-architecture.md",
+        "relative_path": ".bmad/bmm/docs/test-architecture.md",
+        "file_type": "architecture",
+        "part": "root"
+      },
+      {
+        "file_path": "/home/lfgranja/development/saberesesabores/.bmad/bmm/docs/workflow-architecture-reference.md",
+        "relative_path": ".bmad/bmm/docs/workflow-architecture-reference.md",
+        "file_type": "architecture",
+        "part": "root"
+      },
+      {
+        "file_path": "/home/lfgranja/development/saberesesabores/.bmad/bmm/docs/workflow-document-project-reference.md",
+        "relative_path": ".bmad/bmm/docs/workflow-document-project-reference.md",
+        "file_type": "documentation",
+        "part": "root"
+      },
+      {
+        "file_path": "/home/lfgranja/development/saberesesabores/.bmad/bmm/docs/workflows-analysis.md",
+        "relative_path": ".bmad/bmm/docs/workflows-analysis.md",
+        "file_type": "documentation",
+        "part": "root"
+      },
+      {
+        "file_path": "/home/lfgranja/development/saberesesabores/.bmad/bmm/docs/workflows-implementation.md",
+        "relative_path": ".bmad/bmm/docs/workflows-implementation.md",
+        "file_type": "documentation",
+        "part": "root"
+      },
+      {
+        "file_path": "/home/lfgranja/development/saberesesabores/.bmad/bmm/docs/workflows-planning.md",
+        "relative_path": ".bmad/bmm/docs/workflows-planning.md",
+        "file_type": "documentation",
+        "part": "root"
+      },
+      {
+        "file_path": "/home/lfgranja/development/saberesesabores/.bmad/bmm/docs/workflows-solutioning.md",
+        "relative_path": ".bmad/bmm/docs/workflows-solutioning.md",
+        "file_type": "documentation",
+        "part": "root"
+      },
+      {
+        "file_path": "/home/lfgranja/development/saberesesabores/.bmad/docs/gemini-instructions.md",
+        "relative_path": ".bmad/docs/gemini-instructions.md",
+        "file_type": "documentation",
+        "part": "root"
+      },
+      {
+        "file_path": "/home/lfgranja/development/saberesesabores/.bmad/bmm/README.md",
+        "relative_path": ".bmad/bmm/README.md",
+        "file_type": "readme",
+        "part": "root"
+      },
+      {
+        "file_path": "/home/lfgranja/development/saberesesabores/README.md",
+        "relative_path": "README.md",
+        "file_type": "readme",
+        "part": "root"
+      },
+      {
+        "file_path": "/home/lfgranja/development/saberesesabores/docs/github_issues.md",
+        "relative_path": "docs/github_issues.md",
+        "file_type": "issue_tracking",
+        "part": "root"
+      },
+      {
+        "file_path": "/home/lfgranja/development/saberesesabores/docs/sprints/diario_desenvolvimento.md",
+        "relative_path": "docs/sprints/diario_desenvolvimento.md",
+        "file_type": "sprint_log",
+        "part": "root"
+      },
+      {
+        "file_path": "/home/lfgranja/development/saberesesabores/.github/workflows/backend-ci.yml",
+        "relative_path": ".github/workflows/backend-ci.yml",
+        "file_type": "ci/cd",
+        "part": "root"
+      },
+      {
+        "file_path": "/home/lfgranja/development/saberesesabores/.github/workflows/frontend-ci.yml",
+        "relative_path": ".github/workflows/frontend-ci.yml",
+        "file_type": "ci/cd",
+        "part": "root"
+      }
+    ],
+    "technology_stack": [
+      {
+        "part_id": "backend",
+        "language": "TypeScript",
+        "framework": "NestJS",
+        "database": "PostgreSQL (TypeORM)",
+        "authentication": "JWT, Passport.js",
+        "dependencies": [
+          "rxjs",
+          "reflect-metadata",
+          "bcrypt",
+          "class-transformer",
+          "class-validator",
+          "firebase-admin"
+        ],
+        "architecture_pattern": "Service/API-centric"
+      },
+      {
+        "part_id": "frontend",
+        "language": "Dart",
+        "framework": "Flutter",
+        "authentication": "Firebase Auth, Google Sign-In",
+        "state_management": "Provider",
+        "dependencies": [
+          "cupertino_icons",
+          "http",
+          "shared_preferences",
+          "firebase_core",
+          "flutter_dotenv"
+        ],
+        "architecture_pattern": "Component-based (MVVM/Provider)"
+      }
+    ],
+    "conditional_analysis": [
+      {
+        "part_id": "backend",
+        "api_contracts": [
+          "/home/lfgranja/development/saberesesabores/backend/src/auth/auth.service.ts",
+          "/home/lfgranja/development/saberesesabores/backend/src/auth/auth.controller.ts"
+        ],
+        "data_models": [
+          "/home/lfgranja/development/saberesesabores/backend/src/entities/user.entity.ts"
+        ],
+        "deployment_config": [
+          "/home/lfgranja/development/saberesesabores/.github/workflows/backend-ci.yml"
+        ]
+      },
+      {
+        "part_id": "frontend",
+        "api_contracts": [
+          "/home/lfgranja/development/saberesesabores/frontend/lib/providers/auth_provider.dart"
+        ],
+        "data_models": [],
+        "state_management": [
+          "/home/lfgranja/development/saberesesabores/frontend/lib/providers/auth_provider.dart"
+        ],
+        "ui_components": [
+          "/home/lfgranja/development/saberesesabores/frontend/lib/screens/login_screen.dart"
+        ],
+        "deployment_config": [
+          "/home/lfgranja/development/saberesesabores/.github/workflows/frontend-ci.yml"
+        ]
+      }
+    ],
+    "development_operational_info": [
+      {
+        "part_id": "backend",
+        "prerequisites": [
+          "Node.js",
+          "TypeScript"
+        ],
+        "installation_steps": [
+          "npm install"
+        ],
+        "build_commands": [
+          "npm run build"
+        ],
+        "run_commands": [
+          "npm start",
+          "npm run start:dev",
+          "npm run start:debug",
+          "npm run start:prod"
+        ],
+        "test_commands": [
+          "npm test",
+          "npm run test:watch",
+          "npm run test:cov",
+          "npm run test:debug",
+          "npm run test:e2e"
+        ],
+        "lint_commands": [
+          "npm run lint"
+        ],
+        "format_commands": [
+          "npm run format"
+        ],
+        "deployment_config": {
+          "platform": "GitHub Actions",
+          "triggers": [
+            "push to main, develop",
+            "pull_request to main"
+          ],
+          "environment": "ubuntu-latest",
+          "ci_cd_file": "/home/lfgranja/development/saberesesabores/.github/workflows/backend-ci.yml",
+          "steps_summary": "Checkout, Setup Node.js, Install dependencies, Run lint, Run tests"
+        }
+      },
+      {
+        "part_id": "frontend",
+        "prerequisites": [
+          "Flutter SDK",
+          "Dart SDK"
+        ],
+        "installation_steps": [
+          "flutter pub get"
+        ],
+        "build_commands": [
+          "flutter build web",
+          "flutter build apk"
+        ],
+        "run_commands": [
+          "flutter run"
+        ],
+        "test_commands": [
+          "flutter test"
+        ],
+        "lint_commands": [
+          "flutter analyze"
+        ],
+        "deployment_config": {
+          "platform": "GitHub Actions",
+          "triggers": [
+            "push to main, develop",
+            "pull_request to main"
+          ],
+          "environment": "ubuntu-latest",
+          "ci_cd_file": "/home/lfgranja/development/saberesesabores/.github/workflows/frontend-ci.yml",
+          "steps_summary": "Checkout, Setup Flutter, Install dependencies, Run tests, Build for web, Build for Android"
+        }
+      }
+    ]
+  },
+  "outputs_generated": [
+    "project-scan-report.json",
+    "source-tree-analysis.md",
+    "integration-architecture.md",
+    "architecture-backend.md",
+    "architecture-frontend.md",
+    "component-inventory-frontend.md",
+    "development-guide-backend.md",
+    "development-guide-frontend.md",
+    "deployment-guide.md",
+    "contribution-guide.md",
+    "api-contracts-backend.md",
+    "api-contracts-frontend.md",
+    "data-models-backend.md",
+    "project-parts.json",
+    "index.md"
+  ],
+  "resume_instructions": "Starting from step 1",
+  "project_parts": [
+    {
+      "part_id": "backend",
+      "root_path": "/home/lfgranja/development/saberesesabores/backend",
+      "project_type_id": "backend",
+      "documentation_requirements": {
+        "project_type_id": "backend",
+        "requires_api_scan": "true",
+        "requires_data_models": "true",
+        "requires_state_management": "false",
+        "requires_ui_components": "false",
+        "requires_deployment_config": "true",
+        "key_file_patterns": "package.json;requirements.txt;go.mod;Gemfile;pom.xml;build.gradle;Cargo.toml;*.csproj",
+        "critical_directories": "src/;api/;services/;models/;routes/;controllers/;middleware/;handlers/;repositories/;domain/",
+        "integration_scan_patterns": "*client.ts;*repository.ts;*service.ts;*connector*.ts;*adapter*.ts",
+        "test_file_patterns": "*.test.ts;*.spec.ts;*_test.go;test_*.py;*Test.java;*_test.rs",
+        "config_patterns": ".env*;config/*;*.config.*;application*.yml;application*.yaml;appsettings*.json;settings.py",
+        "auth_security_patterns": "*auth*.ts;*session*.ts;*authenticat*;*authorization*;middleware/auth*;guards/;*jwt*;*oauth*",
+        "schema_migration_patterns": "migrations/**;alembic/**;flyway/**;liquibase/**;prisma/**;*.prisma;*migration*.sql;*migration*.ts;db/migrate",
+        "entry_point_patterns": "main.ts;index.ts;server.ts;app.ts;main.go;main.py;Program.cs;__init__.py",
+        "shared_code_patterns": "shared/**;common/**;utils/**;lib/**;core/**;@*/**;pkg/**",
+        "monorepo_workspace_patterns": "pnpm-workspace.yaml;lerna.json;nx.json;go.work",
+        "async_event_patterns": "*event*.ts;*queue*.ts;*subscriber*.ts;*consumer*.ts;*producer*.ts;*worker*.ts;*handler*.ts;jobs/**;workers/**",
+        "ci_cd_patterns": ".github/workflows/**;.gitlab-ci.yml;Jenkinsfile;.circleci/**;azure-pipelines.yml;.drone.yml",
+        "asset_patterns": "N/A",
+        "hardware_interface_patterns": "N/A",
+        "protocol_schema_patterns": "*.proto;*.graphql;graphql/**;*.avro;*.thrift;openapi.*;swagger.*;schema/**",
+        "localization_patterns": "N/A",
+        "requires_hardware_docs": "false",
+        "requires_asset_inventory": "false"
+      }
+    },
+    {
+      "part_id": "frontend",
+      "root_path": "/home/lfgranja/development/saberesesabores/frontend",
+      "project_type_id": "mobile",
+      "documentation_requirements": {
+        "project_type_id": "mobile",
+        "requires_api_scan": "true",
+        "requires_data_models": "true",
+        "requires_state_management": "true",
+        "requires_ui_components": "true",
+        "requires_deployment_config": "true",
+        "key_file_patterns": "package.json;pubspec.yaml;Podfile;build.gradle;app.json;capacitor.config.*;ionic.config.json",
+        "critical_directories": "src/;app/;screens/;components/;services/;models/;assets/;ios/;android/",
+        "integration_scan_patterns": "*client.ts;*service.ts;*api.ts;fetch*.ts;axios*.ts;*http*.ts",
+        "test_file_patterns": "*.test.ts;*.test.tsx;*_test.dart;*.test.dart;**/__tests__/**",
+        "config_patterns": ".env*;config/*;app.json;capacitor.config.*;google-services.json;GoogleService-Info.plist",
+        "auth_security_patterns": "*auth*.ts;*session*.ts;*authenticat*;*permission*;*biometric*;secure-store*",
+        "schema_migration_patterns": "migrations/**;realm/**;*.realm;watermelondb/**;sqlite/**",
+        "entry_point_patterns": "main.ts;index.ts;App.tsx;App.ts;main.dart",
+        "shared_code_patterns": "shared/**;common/**;utils/**;lib/**;components/shared/**;@*/**",
+        "monorepo_workspace_patterns": "pnpm-workspace.yaml;lerna.json;nx.json;turbo.json",
+        "async_event_patterns": "*event*.ts;*notification*.ts;*push*.ts;background-fetch*",
+        "ci_cd_patterns": "fastlane/**;.github/workflows/**;.gitlab-ci.yml;bitbucket-pipelines.yml;appcenter-*",
+        "asset_patterns": "assets/**;Resources/**;res/**;*.xcassets;drawable*/;mipmap*/;images/**",
+        "hardware_interface_patterns": "N/A",
+        "protocol_schema_patterns": "*.proto;graphql/**;*.graphql",
+        "localization_patterns": "i18n/**;locales/**;translations/**;*.strings;*.xml",
+        "requires_hardware_docs": "false",
+        "requires_asset_inventory": "true"
+      }
+    }
+  ]
+}
